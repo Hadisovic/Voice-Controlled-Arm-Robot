@@ -77,3 +77,4 @@ The **Medical Vacuum Assistant** is an advanced robotic control architecture bui
 <div align="center">
   <i>Developed for Advanced Robotics Control and Medical Assistance Automation.</i>
 </div>
+
